@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S Cawdery Bespoke Joinery & Furniture Makers | Master Architectural Joinery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { studioDark: '#1a1816', studioLight: '#f5f3f0', studioAcc: '#8a7d6d' },
+                    fontFamily: { serif: ['"Playfair Display"', 'serif'], sans: ['"Inter"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #1a1816; color: #f5f3f0; font-family: 'Inter', sans-serif; }
+        .title-huge { font-family: 'Playfair Display', serif; font-size: clamp(3rem, 8vw, 7rem); line-height: 0.95; letter-spacing: -0.02em; }
+        .subtitle { font-family: 'Inter', sans-serif; letter-spacing: 0.15em; text-transform: uppercase; font-size: 0.75rem; color: #8a7d6d; }
+        .cta-link { display: inline-flex; align-items: center; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.1em; transition: color 0.3s ease; position: relative; }
+        .cta-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0%; height: 1px; background-color: #f5f3f0; transition: width 0.4s ease; }
+        .cta-link:hover::after { width: 100%; }
+        .cta-arrow { margin-left: 8px; transition: transform 0.3s ease; }
+        .cta-link:hover .cta-arrow { transform: translateX(6px); }
+        .fade-in-up { opacity: 0; transform: translateY(30px); transition: opacity 1s cubic-bezier(0.2,0.8,0.2,1), transform 1s cubic-bezier(0.2,0.8,0.2,1); }
+        .fade-in-up.visible { opacity: 1; transform: translateY(0); }
+        .img-reveal { overflow: hidden; position: relative; background: #111; }
+        .img-reveal img { transition: transform 1.5s cubic-bezier(0.2,0.8,0.2,1); width: 100%; height: 100%; object-fit: cover; }
+        .img-reveal:hover img { transform: scale(1.03); }
+    </style>
+
+    <title>Basement Storage | S Cawdery Bespoke Joinery & Furniture Makers</title>
+</head>
+<body>
+    
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300 bg-studioDark/95 backdrop-blur-sm border-b border-white/5 pt-4 pb-4" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex justify-between items-center">
+            <a href="index.html" class="font-serif text-xl tracking-wide text-white">S Cawdery Bespoke Joinery & Furniture Makers</a>
+            <div class="hidden md:flex space-x-8 items-center text-white">
+                <a href="index.html#about" class="text-sm font-medium hover:text-studioAcc transition-colors">Philosophy</a>
+                <div class="group relative">
+                    <a href="services.html" class="text-sm font-medium hover:text-studioAcc transition-colors flex items-center">Furniture Types <i data-feather="chevron-down" class="ml-1 w-3 h-3"></i></a>
+                    <div class="absolute hidden group-hover:block bg-studioDark border border-white/10 mt-2 p-4 w-64 shadow-xl text-left left-0">
+                        <a href="services.html" class="block py-2 text-sm text-studioAcc border-b border-white/10 font-bold mb-2">View All Services</a>
+                        <a href="alcove-furniture.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Alcove Furniture</a><a href="wardrobes.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Wardrobes</a><a href="cupboards.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Cupboards & Cabinets</a><a href="bookshelves.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Built-In Bookshelves</a><a href="home-office.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Home Office</a><a href="tv-media.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">TV & Media Units</a><a href="loft-wardrobes.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Loft Wardrobes</a><a href="shelving.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Shelving Units</a><a href="benches.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Storage Benches</a><a href="under-stairs.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Under Stairs Storage</a><a href="window-seats.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Window Seats</a><a href="cabin-beds.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Cabin / Loft Beds</a><a href="basement.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Basement Storage</a><a href="beds.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Beds</a>
+                    </div>
+                </div>
+                <a href="before-and-afters.html" class="text-sm font-medium hover:text-studioAcc transition-colors">Before & Afters</a>
+                <a href="gallery.html" class="text-sm font-medium hover:text-studioAcc transition-colors">Gallery</a>
+                <a href="team.html" class="text-sm font-medium hover:text-studioAcc transition-colors">Team</a>
+                <a href="tel:+44 20 8805 3505" class="text-sm font-medium text-studioAcc hover:text-white transition-colors">Call Us</a>
+                <button onclick="document.getElementById('quote-modal').classList.remove('hidden')" class="cta-link !text-white border-none bg-transparent cursor-pointer">Request Quote <i data-feather="arrow-right" class="w-4 h-4 cta-arrow"></i></button>
+            </div>
+            <button class="md:hidden text-white" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-studioDark border-t border-white/10 p-4 flex flex-col space-y-4">
+            <a href="index.html" class="text-white">Home</a>
+            <a href="services.html" class="text-white">Furniture Types</a>
+            <a href="before-and-afters.html" class="text-white">Before & Afters</a>
+            <a href="gallery.html" class="text-white">Gallery</a>
+            <a href="team.html" class="text-white">Team</a>
+            <button onclick="document.getElementById('quote-modal').classList.remove('hidden')" class="text-left text-studioAcc">Request Quote</button>
+        </div>
+    </nav>
+
+    <section class="pt-48 pb-24 px-6 lg:px-12 max-w-7xl mx-auto flex flex-col items-center">
+        <h1 class="font-serif text-5xl md:text-7xl mb-8 text-center">Basement Storage</h1>
+        <div class="w-full max-w-4xl aspect-[21/9] img-reveal mb-12">
+            <img src="https://bunny-wp-pullzone-iwn3jhdyh4.b-cdn.net/wp-content/uploads/2024/05/PXL_20230322_1204022192.jpg" alt="Basement Storage">
+        </div>
+        <div class="max-w-3xl text-lg text-white/80 leading-relaxed space-y-6 text-center">
+            <p>BESPOKE CARPENTRY LONDON Are you looking for built-in cupboards, cabinets, wardrobes, cinema or entertainment units in your basement or cellar? Look at the below of images of how Nick converted his basement into a wine cellar, pantry, extra storage space and man cave. “Our North London Victorian terrace had a small basement, but it was damp, with different heights so you couldn’t stand up properly and was pretty yucky (Rainy referred to it as the upside down place in Stranger Things and refused to go down there).Like all families, we needed more storage space for general household junk, bikes, lawn mower, tools etc and so made the decision to dig out the basement to make it a more usable storage space. We didn’t want to move any of the existing structural supports, so these defined the footprint of the two new rooms and our contractor, Alblofts Ltd, had to shore up the party wall foundations whilst carefully digging down to gain the head-height we needed. Once the spaces were waterproofed and rendered, we then maximised the storage space with clever built in cupboards by Bespoke Carpentry London. In the first room, they designed and built space for a second freezer, drinks fridge and wine cooler alongside a pantry and coat cupboard for winter coats, boots and cycling stuff. In the second room, they created a ‘man cave’ workspace area and great adaptable storage to hide everything away.</p>
+        </div>
+        <div class="mt-16">
+            <button onclick="document.getElementById('quote-modal').classList.remove('hidden')" class="border border-white/20 hover:border-white px-8 py-4 text-sm tracking-widest uppercase transition-colors text-white">Request a Consultation</button>
+        </div>
+        
+        
+        <div class="mt-24 w-full">
+            <h2 class="font-serif text-3xl mb-8 text-center">Basement Storage Project Gallery</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div class="fade-in-up aspect-[4/5] img-reveal border border-white/10"><img loading="lazy" src="https://static.wixstatic.com/media/0217d6_7a8da903732641dfa3eb84f952b290fa~mv2.png" alt="Basement Storage Showcase" class="w-full h-full object-cover"></div><div class="fade-in-up aspect-[4/5] img-reveal border border-white/10"><img loading="lazy" src="https://static.wixstatic.com/media/0217d6_84d4a80fe7b94f0fafdf893eecf8ae2e~mv2.png" alt="Basement Storage Showcase" class="w-full h-full object-cover"></div><div class="fade-in-up aspect-[4/5] img-reveal border border-white/10"><img loading="lazy" src="https://static.wixstatic.com/media/0217d6_43cb88cea1ef44aa8792789ca6584dc6~mv2_d_4032_3024_s_4_2.jpg" alt="Basement Storage Showcase" class="w-full h-full object-cover"></div><div class="fade-in-up aspect-[4/5] img-reveal border border-white/10"><img loading="lazy" src="https://static.wixstatic.com/media/0217d6_b53417be2a7740f3bb966a5d49dea6eb~mv2.png" alt="Basement Storage Showcase" class="w-full h-full object-cover"></div><div class="fade-in-up aspect-[4/5] img-reveal border border-white/10"><img loading="lazy" src="https://static.wixstatic.com/media/0217d6_41c901f6a65a4cf594df5648b0128686~mv2_d_2048_1536_s_2.jpg" alt="Basement Storage Showcase" class="w-full h-full object-cover"></div><div class="fade-in-up aspect-[4/5] img-reveal border border-white/10"><img loading="lazy" src="https://static.wixstatic.com/media/8d6893330740455c96d218258a458aa4.png" alt="Basement Storage Showcase" class="w-full h-full object-cover"></div>
+            </div>
+        </div>
+        
+        
+    </section>
+    
+    <footer id="contact" class="bg-[#110f0e] border-t border-white/5 pt-24 pb-12 px-6 lg:px-12 relative overflow-hidden text-left">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 lg:gap-32 relative z-10 text-left">
+            <div class="fade-in-up text-left">
+                <h2 class="font-serif text-4xl mb-6 text-white text-left">Commission a Project.</h2>
+                <p class="text-studioLight/60 font-light leading-relaxed mb-12 max-w-md text-left">
+                    We invite architects, designers, and private clients to discuss upcoming commissions. Our workshop capacity is strictly limited to ensure uncompromising quality.
+                </p>
+                <div class="space-y-6 text-left">
+                    <div class="text-left">
+                        <span class="subtitle block mb-1">Workshop & Design Studio</span>
+                        <p class="text-lg font-serif text-white">Redburn Industrial Estate, Enfield EN3 4LQ, United Kingdom</p>
+                    </div>
+                    <div class="text-left">
+                        <span class="subtitle block mb-1">Direct Enquiries</span>
+                        <a href="mailto:cawdery@outlook.com" class="text-lg font-serif text-white hover:text-studioAcc transition-colors">cawdery@outlook.com</a>
+                    </div>
+                    <div class="text-left">
+                        <span class="subtitle block mb-1">Phone</span>
+                        <a href="tel:+44 20 8805 3505" class="text-lg font-serif text-white hover:text-studioAcc transition-colors">+44 20 8805 3505</a>
+                    </div>
+                </div>
+            </div>
+            <div class="fade-in-up">
+                <div class="w-full h-full min-h-[300px] border border-white/10">
+                    <iframe class="w-full h-full grayscale opacity-80" src="https://maps.google.com/maps?q=27%20Old%20Gloucester%20St,%20London%20WC1N%203AX&t=&z=13&ie=UTF8&iwloc=&output=embed" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-24 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center text-xs text-white/40">
+            <p>&copy; <script>document.write(new Date().getFullYear())</script> S Cawdery Bespoke Joinery & Furniture Makers. All rights reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors">Instagram</a>
+                <a href="#" class="hover:text-white transition-colors">Pinterest</a>
+                <a href="#" class="hover:text-white transition-colors">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quote Modal -->
+    <div id="quote-modal" class="fixed inset-0 z-[100] bg-black/80 backdrop-blur-md hidden flex items-center justify-center p-6 text-left">
+        <div class="bg-studioDark border border-white/10 p-8 w-full max-w-xl relative">
+            <button onclick="document.getElementById('quote-modal').classList.add('hidden')" class="absolute top-6 right-6 text-white/50 hover:text-white">
+                <i data-feather="x"></i>
+            </button>
+            <h3 class="font-serif text-3xl text-white mb-2">Request a Quote</h3>
+            <p class="text-studioLight/60 text-sm mb-8">Tell us about your next project.</p>
+            <form action="https://formsubmit.co/cawdery@outlook.com" method="POST" class="space-y-6">
+                <input type="hidden" name="_next" value="#">
+                <input type="hidden" name="_captcha" value="false">
+                <div class="relative">
+                    <input type="text" name="name" required class="w-full bg-transparent border-b border-white/20 pb-2 text-studioLight font-light focus:outline-none focus:border-studioAcc placeholder-white/40" placeholder="Full Name">
+                </div>
+                <div class="relative">
+                    <input type="email" name="email" required class="w-full bg-transparent border-b border-white/20 pb-2 text-studioLight font-light focus:outline-none focus:border-studioAcc placeholder-white/40" placeholder="Email Address">
+                </div>
+                <div class="relative">
+                    <input type="tel" name="phone" class="w-full bg-transparent border-b border-white/20 pb-2 text-studioLight font-light focus:outline-none focus:border-studioAcc placeholder-white/40" placeholder="Phone Number">
+                </div>
+                <div class="relative">
+                    <select name="service" class="w-full bg-transparent border-b border-white/20 pb-2 text-white/40 font-light focus:outline-none focus:border-studioAcc appearance-none rounded-none text-left">
+                        <option value="" disabled selected>Select a Service</option>
+                        <option value="Alcove Furniture">Alcove Furniture</option><option value="Wardrobes">Wardrobes</option><option value="Cupboards & Cabinets">Cupboards & Cabinets</option><option value="Built-In Bookshelves">Built-In Bookshelves</option><option value="Home Office">Home Office</option><option value="TV & Media Units">TV & Media Units</option><option value="Loft Wardrobes">Loft Wardrobes</option><option value="Shelving Units">Shelving Units</option><option value="Storage Benches">Storage Benches</option><option value="Under Stairs Storage">Under Stairs Storage</option><option value="Window Seats">Window Seats</option><option value="Cabin / Loft Beds">Cabin / Loft Beds</option><option value="Basement Storage">Basement Storage</option><option value="Beds">Beds</option>
+                    </select>
+                </div>
+                <div class="relative pt-2">
+                    <textarea name="message" rows="3" required class="w-full bg-transparent border-b border-white/20 pb-2 text-studioLight font-light focus:outline-none focus:border-studioAcc placeholder-white/40 resize-none" placeholder="Project Details"></textarea>
+                </div>
+                <button type="submit" class="cta-link mt-4 pt-2 !text-white flex items-center border-none bg-transparent cursor-pointer">
+                    Submit Request <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+    <script>
+        feather.replace();
+        document.addEventListener("DOMContentLoaded", function() {
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { root: null, rootMargin: '0px', threshold: 0.15 });
+            document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+        });
+    </script>
+
+</body>
+</html>

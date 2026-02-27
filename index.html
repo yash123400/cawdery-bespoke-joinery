@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S Cawdery Bespoke Joinery & Furniture Makers | Master Architectural Joinery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { studioDark: '#1a1816', studioLight: '#f5f3f0', studioAcc: '#8a7d6d' },
+                    fontFamily: { serif: ['"Playfair Display"', 'serif'], sans: ['"Inter"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #1a1816; color: #f5f3f0; font-family: 'Inter', sans-serif; }
+        .title-huge { font-family: 'Playfair Display', serif; font-size: clamp(3rem, 8vw, 7rem); line-height: 0.95; letter-spacing: -0.02em; }
+        .subtitle { font-family: 'Inter', sans-serif; letter-spacing: 0.15em; text-transform: uppercase; font-size: 0.75rem; color: #8a7d6d; }
+        .cta-link { display: inline-flex; align-items: center; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.1em; transition: color 0.3s ease; position: relative; }
+        .cta-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0%; height: 1px; background-color: #f5f3f0; transition: width 0.4s ease; }
+        .cta-link:hover::after { width: 100%; }
+        .cta-arrow { margin-left: 8px; transition: transform 0.3s ease; }
+        .cta-link:hover .cta-arrow { transform: translateX(6px); }
+        .fade-in-up { opacity: 0; transform: translateY(30px); transition: opacity 1s cubic-bezier(0.2,0.8,0.2,1), transform 1s cubic-bezier(0.2,0.8,0.2,1); }
+        .fade-in-up.visible { opacity: 1; transform: translateY(0); }
+        .img-reveal { overflow: hidden; position: relative; background: #111; }
+        .img-reveal img { transition: transform 1.5s cubic-bezier(0.2,0.8,0.2,1); width: 100%; height: 100%; object-fit: cover; }
+        .img-reveal:hover img { transform: scale(1.03); }
+    </style>
+
+</head>
+<body class="selection:bg-studioAcc selection:text-white text-left">
+    
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300 bg-studioDark/95 backdrop-blur-sm border-b border-white/5 pt-4 pb-4" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex justify-between items-center">
+            <a href="index.html" class="font-serif text-xl tracking-wide text-white">S Cawdery Bespoke Joinery & Furniture Makers</a>
+            <div class="hidden md:flex space-x-8 items-center text-white">
+                <a href="index.html#about" class="text-sm font-medium hover:text-studioAcc transition-colors">Philosophy</a>
+                <div class="group relative">
+                    <a href="services.html" class="text-sm font-medium hover:text-studioAcc transition-colors flex items-center">Furniture Types <i data-feather="chevron-down" class="ml-1 w-3 h-3"></i></a>
+                    <div class="absolute hidden group-hover:block bg-studioDark border border-white/10 mt-2 p-4 w-64 shadow-xl text-left left-0">
+                        <a href="services.html" class="block py-2 text-sm text-studioAcc border-b border-white/10 font-bold mb-2">View All Services</a>
+                        <a href="alcove-furniture.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Alcove Furniture</a><a href="wardrobes.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Wardrobes</a><a href="cupboards.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Cupboards & Cabinets</a><a href="bookshelves.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Built-In Bookshelves</a><a href="home-office.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Home Office</a><a href="tv-media.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">TV & Media Units</a><a href="loft-wardrobes.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Loft Wardrobes</a><a href="shelving.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Shelving Units</a><a href="benches.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Storage Benches</a><a href="under-stairs.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Under Stairs Storage</a><a href="window-seats.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Window Seats</a><a href="cabin-beds.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Cabin / Loft Beds</a><a href="basement.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Basement Storage</a><a href="beds.html" class="block py-2 text-sm text-white/80 hover:text-studioAcc">Beds</a>
+                    </div>
+                </div>
+                <a href="before-and-afters.html" class="text-sm font-medium hover:text-studioAcc transition-colors">Before & Afters</a>
+                <a href="gallery.html" class="text-sm font-medium hover:text-studioAcc transition-colors">Gallery</a>
+                <a href="team.html" class="text-sm font-medium hover:text-studioAcc transition-colors">Team</a>
+                <a href="tel:+44 20 8805 3505" class="text-sm font-medium text-studioAcc hover:text-white transition-colors">Call Us</a>
+                <button onclick="document.getElementById('quote-modal').classList.remove('hidden')" class="cta-link !text-white border-none bg-transparent cursor-pointer">Request Quote <i data-feather="arrow-right" class="w-4 h-4 cta-arrow"></i></button>
+            </div>
+            <button class="md:hidden text-white" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-studioDark border-t border-white/10 p-4 flex flex-col space-y-4">
+            <a href="index.html" class="text-white">Home</a>
+            <a href="services.html" class="text-white">Furniture Types</a>
+            <a href="before-and-afters.html" class="text-white">Before & Afters</a>
+            <a href="gallery.html" class="text-white">Gallery</a>
+            <a href="team.html" class="text-white">Team</a>
+            <button onclick="document.getElementById('quote-modal').classList.remove('hidden')" class="text-left text-studioAcc">Request Quote</button>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-end pb-24 lg:pb-32 px-6 lg:px-12 bg-studioDark overflow-hidden">
+        <div class="absolute inset-0 w-full h-full z-0 img-reveal">
+            <div class="absolute inset-0 bg-black/50 z-10"></div>
+            <img src="assets/images/hero.png" class="w-full h-full object-cover object-center translate-y-[-10%]" alt="Master Craftsman">
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto w-full fade-in-up">
+            <span class="subtitle block mb-6 text-studioAcc">London's Premier Joinery</span>
+            <h1 class="title-huge font-serif text-white max-w-5xl">Form<br>Follows<br>Feeling.</h1>
+            <div class="mt-12 flex space-x-8">
+                <button onclick="document.getElementById('quote-modal').classList.remove('hidden')" class="cta-link text-white">Get a Quote <i data-feather="arrow-right" class="w-4 h-4 cta-arrow"></i></button>
+                <a href="#about" class="cta-link text-white/60 hover:text-white">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Note Section -->
+    <section id="about" class="py-32 bg-white text-studioDark px-6 lg:px-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="fade-in-up max-w-lg text-left">
+                <h2 class="font-serif text-4xl mb-4 leading-tight">Your Local Carpenter in London</h2>
+                <h3 class="font-serif text-2xl mb-8 leading-tight text-studioDark/80">Welcome to our world of exquisite craftsmanship and tailored design at S Cawdery Bespoke Joinery & Furniture Makers.</h3>
+                <p class="text-studioDark/70 leading-relaxed mb-4">
+                    For years, we've been transforming spaces, maximising every nook and cranny to create bespoke furniture that embodies elegance and functionality.
+                </p>
+                <p class="text-studioDark/70 leading-relaxed mb-6">
+                    Founded with a passion for woodworking, our carpentry company thrives on the principle of translating precise visions into reality. Whether you're a fan of more traditional styles or wish for your interior to be as cutting-edge as possible, high-quality accessories will give you a solid solution for many years to come. That is exactly what we are all about.
+                </p>
+                <a href="team.html" class="cta-link border-studioDark border-b text-studioDark font-bold hover:opacity-70">Meet The Team <i data-feather="arrow-right" class="w-4 h-4 cta-arrow"></i></a>
+            </div>
+            <div class="aspect-[3/4] img-reveal fade-in-up">
+                <img src="https://static.wixstatic.com/media/0217d6_b53417be2a7740f3bb966a5d49dea6eb~mv2.png/v1/fill/w_57,h_51,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/0217d6_b53417be2a7740f3bb966a5d49dea6eb~mv2.png" alt="Founder" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="portfolio" class="px-6 lg:px-12 py-32 max-w-[1600px] mx-auto text-white">
+        <div class="text-center mb-20 fade-in-up">
+            <span class="subtitle block mb-4 border-b border-studioAcc inline-block pb-1">Our Capabilities</span>
+            <h2 class="font-serif text-4xl md:text-5xl">Bespoke Furniture</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 text-left">
+            
+            <a href="alcove-furniture.html" class="fade-in-up group relative block aspect-[4/5] img-reveal overflow-hidden cursor-pointer text-left">
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors z-10"></div>
+                <img src="https://bunny-wp-pullzone-iwn3jhdyh4.b-cdn.net/wp-content/uploads/2024/03/Built-in-alcove-cupboard.jpg" class="w-full h-full object-cover" alt="Alcove Furniture">
+                <div class="absolute bottom-8 left-8 z-20 text-left">
+                    <h3 class="font-serif text-2xl text-white mb-2">Alcove Furniture</h3>
+                    <span class="text-xs uppercase tracking-widest text-studioAcc flex items-center group-hover:text-white transition-colors text-left">View Details <i data-feather="arrow-right" class="w-3 h-3 ml-2 transform group-hover:translate-x-2 transition-transform"></i></span>
+                </div>
+            </a>
+            
+            <a href="wardrobes.html" class="fade-in-up group relative block aspect-[4/5] img-reveal overflow-hidden cursor-pointer text-left">
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors z-10"></div>
+                <img src="https://bunny-wp-pullzone-iwn3jhdyh4.b-cdn.net/wp-content/uploads/2023/11/Tessa-Friend-3.jpg" class="w-full h-full object-cover" alt="Wardrobes">
+                <div class="absolute bottom-8 left-8 z-20 text-left">
+                    <h3 class="font-serif text-2xl text-white mb-2">Wardrobes</h3>
+                    <span class="text-xs uppercase tracking-widest text-studioAcc flex items-center group-hover:text-white transition-colors text-left">View Details <i data-feather="arrow-right" class="w-3 h-3 ml-2 transform group-hover:translate-x-2 transition-transform"></i></span>
+                </div>
+            </a>
+            
+            <a href="cupboards.html" class="fade-in-up group relative block aspect-[4/5] img-reveal overflow-hidden cursor-pointer text-left">
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors z-10"></div>
+                <img src="https://bunny-wp-pullzone-iwn3jhdyh4.b-cdn.net/wp-content/uploads/2024/05/Fitted-alcove-cupboards-with-floating-shelves-on-either-side-of-chimney.jpg" class="w-full h-full object-cover" alt="Cupboards & Cabinets">
+                <div class="absolute bottom-8 left-8 z-20 text-left">
+                    <h3 class="font-serif text-2xl text-white mb-2">Cupboards & Cabinets</h3>
+                    <span class="text-xs uppercase tracking-widest text-studioAcc flex items-center group-hover:text-white transition-colors text-left">View Details <i data-feather="arrow-right" class="w-3 h-3 ml-2 transform group-hover:translate-x-2 transition-transform"></i></span>
+                </div>
+            </a>
+            
+            <a href="bookshelves.html" class="fade-in-up group relative block aspect-[4/5] img-reveal overflow-hidden cursor-pointer text-left">
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors z-10"></div>
+                <img src="https://bunny-wp-pullzone-iwn3jhdyh4.b-cdn.net/wp-content/uploads/2024/04/Built-in-bookshelf.jpg" class="w-full h-full object-cover" alt="Built-In Bookshelves">
+                <div class="absolute bottom-8 left-8 z-20 text-left">
+                    <h3 class="font-serif text-2xl text-white mb-2">Built-In Bookshelves</h3>
+                    <span class="text-xs uppercase tracking-widest text-studioAcc flex items-center group-hover:text-white transition-colors text-left">View Details <i data-feather="arrow-right" class="w-3 h-3 ml-2 transform group-hover:translate-x-2 transition-transform"></i></span>
+                </div>
+            </a>
+            
+            <a href="home-office.html" class="fade-in-up group relative block aspect-[4/5] img-reveal overflow-hidden cursor-pointer text-left">
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors z-10"></div>
+                <img src="https://bunny-wp-pullzone-iwn3jhdyh4.b-cdn.net/wp-content/uploads/2023/12/Built-in-home-office-unit.jpg" class="w-full h-full object-cover" alt="Home Office">
+                <div class="absolute bottom-8 left-8 z-20 text-left">
+                    <h3 class="font-serif text-2xl text-white mb-2">Home Office</h3>
+                    <span class="text-xs uppercase tracking-widest text-studioAcc flex items-center group-hover:text-white transition-colors text-left">View Details <i data-feather="arrow-right" class="w-3 h-3 ml-2 transform group-hover:translate-x-2 transition-transform"></i></span>
+                </div>
+            </a>
+            
+            <a href="tv-media.html" class="fade-in-up group relative block aspect-[4/5] img-reveal overflow-hidden cursor-pointer text-left">
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors z-10"></div>
+                <img src="https://bunny-wp-pullzone-iwn3jhdyh4.b-cdn.net/wp-content/uploads/2024/04/TV-Unit.jpg" class="w-full h-full object-cover" alt="TV & Media Units">
+                <div class="absolute bottom-8 left-8 z-20 text-left">
+                    <h3 class="font-serif text-2xl text-white mb-2">TV & Media Units</h3>
+                    <span class="text-xs uppercase tracking-widest text-studioAcc flex items-center group-hover:text-white transition-colors text-left">View Details <i data-feather="arrow-right" class="w-3 h-3 ml-2 transform group-hover:translate-x-2 transition-transform"></i></span>
+                </div>
+            </a>
+            
+        </div>
+        <div class="text-center mt-16 fade-in-up">
+             <a href="services.html" class="border border-white/20 hover:border-white px-8 py-4 text-sm tracking-widest uppercase transition-colors text-white inline-block">View All Services</a>
+        </div>
+    </section>
+
+    <!-- Reviews / Testimonials -->
+    <section class="py-32 bg-studioLight text-studioDark px-6 lg:px-12 text-center">
+        <div class="max-w-4xl mx-auto text-center fade-in-up">
+            <span class="subtitle !text-studioDark/50 block mb-6">Client Experiences</span>
+            <div class="flex justify-center mb-6 text-yellow-500">
+                <i data-feather="star" class="w-6 h-6 fill-current"></i>
+                <i data-feather="star" class="w-6 h-6 fill-current"></i>
+                <i data-feather="star" class="w-6 h-6 fill-current"></i>
+                <i data-feather="star" class="w-6 h-6 fill-current"></i>
+                <i data-feather="star" class="w-6 h-6 fill-current"></i>
+            </div>
+            <h2 class="font-serif text-3xl md:text-5xl leading-tight mb-8">"Exceptional quality and craftsmanship. The team delivered precisely what we needed, transforming an ordinary concept into a true centrepiece of our building. We highly recommend their bespoke joinery services."</h2>
+            <p class="uppercase tracking-widest text-xs font-bold">— Michael McCarthy, Assistant Quantity Surveyor @ Cosmur Construction</p>
+        </div>
+    </section>
+
+    <!-- FAQs & Featured In -->
+    <section class="py-32 px-6 lg:px-12 max-w-7xl mx-auto text-white">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+            <div class="fade-in-up">
+                <h3 class="font-serif text-3xl mb-12 border-b border-white/10 pb-4">Frequently Asked Questions</h3>
+                <div class="space-y-8">
+                    <div>
+                        <h4 class="font-bold text-lg mb-2">What materials do you use?</h4>
+                        <p class="text-white/60 text-sm leading-relaxed">We predominantly use MDF for its durability and versatility, ensuring smooth finishes free of knots, perfect for custom hand-painting.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-2">Do you work off-site or on-site?</h4>
+                        <p class="text-white/60 text-sm leading-relaxed">We build and fit on-site to ensure precision alignment, adapting seamlessly to any architectural irregularities like slanted floors or ceilings.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-2">How do I get a quote?</h4>
+                        <p class="text-white/60 text-sm leading-relaxed">Book a design visit. We provide detailed drawings upon a deposit, allowing for full aesthetic iterations before the saws start running.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="fade-in-up flex flex-col justify-center bg-white/5 border border-white/10 p-12 text-center text-white invert">
+                <span class="subtitle block mb-8 text-black font-bold">Featured In</span>
+                <div class="grid grid-cols-3 gap-8 items-center justify-items-center">
+                    <img src="https://bunny-wp-pullzone-iwn3jhdyh4.b-cdn.net/wp-content/uploads/2023/10/Untitled-design-1-e1715785522114.png" alt="Featured in Logo" class="h-12 w-auto object-contain"><img src="https://bunny-wp-pullzone-iwn3jhdyh4.b-cdn.net/wp-content/uploads/2023/10/2-3-e1715785464221-768x131.png" alt="Featured in Logo" class="h-12 w-auto object-contain"><img src="https://bunny-wp-pullzone-iwn3jhdyh4.b-cdn.net/wp-content/uploads/2023/10/Untitled-design-e1715785546210.png" alt="Featured in Logo" class="h-12 w-auto object-contain"><img src="https://bunny-wp-pullzone-iwn3jhdyh4.b-cdn.net/wp-content/uploads/2023/10/3-1-e1723126366786-768x164.jpg" alt="Featured in Logo" class="h-12 w-auto object-contain"><img src="https://bunny-wp-pullzone-iwn3jhdyh4.b-cdn.net/wp-content/uploads/2024/08/Untitled-design-43-768x124.jpg" alt="Featured in Logo" class="h-12 w-auto object-contain"><img src="https://bunny-wp-pullzone-iwn3jhdyh4.b-cdn.net/wp-content/uploads/2023/10/Untitled-design-3-e1715785651541.png" alt="Featured in Logo" class="h-12 w-auto object-contain">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer id="contact" class="bg-[#110f0e] border-t border-white/5 pt-24 pb-12 px-6 lg:px-12 relative overflow-hidden text-left">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 lg:gap-32 relative z-10 text-left">
+            <div class="fade-in-up text-left">
+                <h2 class="font-serif text-4xl mb-6 text-white text-left">Commission a Project.</h2>
+                <p class="text-studioLight/60 font-light leading-relaxed mb-12 max-w-md text-left">
+                    We invite architects, designers, and private clients to discuss upcoming commissions. Our workshop capacity is strictly limited to ensure uncompromising quality.
+                </p>
+                <div class="space-y-6 text-left">
+                    <div class="text-left">
+                        <span class="subtitle block mb-1">Workshop & Design Studio</span>
+                        <p class="text-lg font-serif text-white">Redburn Industrial Estate, Enfield EN3 4LQ, United Kingdom</p>
+                    </div>
+                    <div class="text-left">
+                        <span class="subtitle block mb-1">Direct Enquiries</span>
+                        <a href="mailto:cawdery@outlook.com" class="text-lg font-serif text-white hover:text-studioAcc transition-colors">cawdery@outlook.com</a>
+                    </div>
+                    <div class="text-left">
+                        <span class="subtitle block mb-1">Phone</span>
+                        <a href="tel:+44 20 8805 3505" class="text-lg font-serif text-white hover:text-studioAcc transition-colors">+44 20 8805 3505</a>
+                    </div>
+                </div>
+            </div>
+            <div class="fade-in-up">
+                <div class="w-full h-full min-h-[300px] border border-white/10">
+                    <iframe class="w-full h-full grayscale opacity-80" src="https://maps.google.com/maps?q=27%20Old%20Gloucester%20St,%20London%20WC1N%203AX&t=&z=13&ie=UTF8&iwloc=&output=embed" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-24 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center text-xs text-white/40">
+            <p>&copy; <script>document.write(new Date().getFullYear())</script> S Cawdery Bespoke Joinery & Furniture Makers. All rights reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors">Instagram</a>
+                <a href="#" class="hover:text-white transition-colors">Pinterest</a>
+                <a href="#" class="hover:text-white transition-colors">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quote Modal -->
+    <div id="quote-modal" class="fixed inset-0 z-[100] bg-black/80 backdrop-blur-md hidden flex items-center justify-center p-6 text-left">
+        <div class="bg-studioDark border border-white/10 p-8 w-full max-w-xl relative">
+            <button onclick="document.getElementById('quote-modal').classList.add('hidden')" class="absolute top-6 right-6 text-white/50 hover:text-white">
+                <i data-feather="x"></i>
+            </button>
+            <h3 class="font-serif text-3xl text-white mb-2">Request a Quote</h3>
+            <p class="text-studioLight/60 text-sm mb-8">Tell us about your next project.</p>
+            <form action="https://formsubmit.co/cawdery@outlook.com" method="POST" class="space-y-6">
+                <input type="hidden" name="_next" value="#">
+                <input type="hidden" name="_captcha" value="false">
+                <div class="relative">
+                    <input type="text" name="name" required class="w-full bg-transparent border-b border-white/20 pb-2 text-studioLight font-light focus:outline-none focus:border-studioAcc placeholder-white/40" placeholder="Full Name">
+                </div>
+                <div class="relative">
+                    <input type="email" name="email" required class="w-full bg-transparent border-b border-white/20 pb-2 text-studioLight font-light focus:outline-none focus:border-studioAcc placeholder-white/40" placeholder="Email Address">
+                </div>
+                <div class="relative">
+                    <input type="tel" name="phone" class="w-full bg-transparent border-b border-white/20 pb-2 text-studioLight font-light focus:outline-none focus:border-studioAcc placeholder-white/40" placeholder="Phone Number">
+                </div>
+                <div class="relative">
+                    <select name="service" class="w-full bg-transparent border-b border-white/20 pb-2 text-white/40 font-light focus:outline-none focus:border-studioAcc appearance-none rounded-none text-left">
+                        <option value="" disabled selected>Select a Service</option>
+                        <option value="Alcove Furniture">Alcove Furniture</option><option value="Wardrobes">Wardrobes</option><option value="Cupboards & Cabinets">Cupboards & Cabinets</option><option value="Built-In Bookshelves">Built-In Bookshelves</option><option value="Home Office">Home Office</option><option value="TV & Media Units">TV & Media Units</option><option value="Loft Wardrobes">Loft Wardrobes</option><option value="Shelving Units">Shelving Units</option><option value="Storage Benches">Storage Benches</option><option value="Under Stairs Storage">Under Stairs Storage</option><option value="Window Seats">Window Seats</option><option value="Cabin / Loft Beds">Cabin / Loft Beds</option><option value="Basement Storage">Basement Storage</option><option value="Beds">Beds</option>
+                    </select>
+                </div>
+                <div class="relative pt-2">
+                    <textarea name="message" rows="3" required class="w-full bg-transparent border-b border-white/20 pb-2 text-studioLight font-light focus:outline-none focus:border-studioAcc placeholder-white/40 resize-none" placeholder="Project Details"></textarea>
+                </div>
+                <button type="submit" class="cta-link mt-4 pt-2 !text-white flex items-center border-none bg-transparent cursor-pointer">
+                    Submit Request <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+    <script>
+        feather.replace();
+        document.addEventListener("DOMContentLoaded", function() {
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { root: null, rootMargin: '0px', threshold: 0.15 });
+            document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+        });
+    </script>
+
+</body>
+</html>
